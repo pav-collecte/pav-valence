@@ -1,0 +1,682 @@
+{
+ "commune": "Valence",
+ "departement": "26",
+ "maj": "2026-11-28T01:31:57Z",
+ "source": "classeur des relevés de Valence",
+ "referentiel": [],
+ "aVerifier": [
+  {
+   "site": "VALE-01",
+   "nom": "Rue Jean Racine",
+   "lat": 44.920012,
+   "lon": 4.886179,
+   "flux": "verre",
+   "nbUnites": 1
+  },
+  {
+   "site": "VALE-02",
+   "nom": "Rue Faventines",
+   "lat": 44.911893,
+   "lon": 4.91309,
+   "flux": "ordures_menageres",
+   "nbUnites": 1
+  },
+  {
+   "site": "VALE-02",
+   "nom": "Rue Faventines",
+   "lat": 44.911893,
+   "lon": 4.91309,
+   "flux": "emballages",
+   "nbUnites": 1
+  },
+  {
+   "site": "VALE-02",
+   "nom": "Rue Faventines",
+   "lat": 44.911893,
+   "lon": 4.91309,
+   "flux": "verre",
+   "nbUnites": 1
+  },
+  {
+   "site": "VALE-02",
+   "nom": "Rue Faventines",
+   "lat": 44.911893,
+   "lon": 4.91309,
+   "flux": "papier",
+   "nbUnites": 1
+  },
+  {
+   "site": "VALE-02",
+   "nom": "Rue Faventines",
+   "lat": 44.911893,
+   "lon": 4.91309,
+   "flux": "carton",
+   "nbUnites": 1
+  },
+  {
+   "site": "VALE-02",
+   "nom": "Rue Faventines",
+   "lat": 44.911893,
+   "lon": 4.91309,
+   "flux": "textile",
+   "nbUnites": 1
+  },
+  {
+   "site": "VALE-03",
+   "nom": "Rue Dauphine",
+   "lat": 44.933473,
+   "lon": 4.8917,
+   "flux": "verre",
+   "nbUnites": 2
+  },
+  {
+   "site": "VALE-04",
+   "nom": "Boulevard Bancel",
+   "lat": 44.930469,
+   "lon": 4.893815,
+   "flux": "verre",
+   "nbUnites": 1
+  },
+  {
+   "site": "VALE-05",
+   "nom": "Place Alphonse de Lamartine",
+   "lat": 44.929841,
+   "lon": 4.900182,
+   "flux": "verre",
+   "nbUnites": 1
+  },
+  {
+   "site": "VALE-06",
+   "nom": "Rue Chevandier",
+   "lat": 44.927517,
+   "lon": 4.891674,
+   "flux": "verre",
+   "nbUnites": 1
+  },
+  {
+   "site": "VALE-07",
+   "nom": "Rue Jean Bertin",
+   "lat": 44.914336,
+   "lon": 4.91536,
+   "flux": "verre",
+   "nbUnites": 1
+  },
+  {
+   "site": "VALE-08",
+   "nom": "Place Simone Veil",
+   "lat": 44.931497,
+   "lon": 4.892407,
+   "flux": "verre",
+   "nbUnites": 2
+  },
+  {
+   "site": "VALE-08",
+   "nom": "Place Simone Veil",
+   "lat": 44.931497,
+   "lon": 4.892407,
+   "flux": "emballages",
+   "nbUnites": 4
+  },
+  {
+   "site": "VALE-08",
+   "nom": "Place Simone Veil",
+   "lat": 44.931497,
+   "lon": 4.892407,
+   "flux": "papier",
+   "nbUnites": 4
+  },
+  {
+   "site": "VALE-09",
+   "nom": "Rue du Docteur André Rigal",
+   "lat": 44.927793,
+   "lon": 4.913675,
+   "flux": "verre",
+   "nbUnites": 1
+  },
+  {
+   "site": "VALE-10",
+   "nom": "Place Aristide Briand",
+   "lat": 44.929303,
+   "lon": 4.889587,
+   "flux": "verre",
+   "nbUnites": 1
+  },
+  {
+   "site": "VALE-11",
+   "nom": "Rue Faventines 2",
+   "lat": 44.914042,
+   "lon": 4.913403,
+   "flux": "verre",
+   "nbUnites": 1
+  },
+  {
+   "site": "VALE-12",
+   "nom": "Avenue Victor Hugo",
+   "lat": 44.917349,
+   "lon": 4.885314,
+   "flux": "verre",
+   "nbUnites": 1
+  },
+  {
+   "site": "VALE-13",
+   "nom": "Rue Denis Papin",
+   "lat": 44.925274,
+   "lon": 4.891466,
+   "flux": "textile",
+   "nbUnites": 1
+  },
+  {
+   "site": "VALE-14",
+   "nom": "Avenue des Baumes",
+   "lat": 44.915669,
+   "lon": 4.89082,
+   "flux": "verre",
+   "nbUnites": 1
+  },
+  {
+   "site": "VALE-15",
+   "nom": "Rue Jean Bertin 2",
+   "lat": 44.915294,
+   "lon": 4.918148,
+   "flux": "verre",
+   "nbUnites": 1
+  },
+  {
+   "site": "VALE-16",
+   "nom": "Rue du Refuge",
+   "lat": 44.927563,
+   "lon": 4.893895,
+   "flux": "verre",
+   "nbUnites": 1
+  },
+  {
+   "site": "VALE-17",
+   "nom": "Rue Simone Signoret",
+   "lat": 44.943214,
+   "lon": 4.916158,
+   "flux": "verre",
+   "nbUnites": 1
+  },
+  {
+   "site": "VALE-18",
+   "nom": "Rue Benjamin Franklin",
+   "lat": 44.916184,
+   "lon": 4.887136,
+   "flux": "verre",
+   "nbUnites": 1
+  },
+  {
+   "site": "VALE-19",
+   "nom": "Rue Francis Poulenc",
+   "lat": 44.927602,
+   "lon": 4.918721,
+   "flux": "verre",
+   "nbUnites": 1
+  },
+  {
+   "site": "VALE-20",
+   "nom": "Allée Pauline Carton",
+   "lat": 44.947314,
+   "lon": 4.914165,
+   "flux": "ordures_menageres",
+   "nbUnites": 1
+  },
+  {
+   "site": "VALE-20",
+   "nom": "Allée Pauline Carton",
+   "lat": 44.947314,
+   "lon": 4.914165,
+   "flux": "emballages",
+   "nbUnites": 1
+  },
+  {
+   "site": "VALE-20",
+   "nom": "Allée Pauline Carton",
+   "lat": 44.947314,
+   "lon": 4.914165,
+   "flux": "verre",
+   "nbUnites": 1
+  },
+  {
+   "site": "VALE-20",
+   "nom": "Allée Pauline Carton",
+   "lat": 44.947314,
+   "lon": 4.914165,
+   "flux": "papier",
+   "nbUnites": 1
+  },
+  {
+   "site": "VALE-20",
+   "nom": "Allée Pauline Carton",
+   "lat": 44.947314,
+   "lon": 4.914165,
+   "flux": "carton",
+   "nbUnites": 1
+  },
+  {
+   "site": "VALE-20",
+   "nom": "Allée Pauline Carton",
+   "lat": 44.947314,
+   "lon": 4.914165,
+   "flux": "textile",
+   "nbUnites": 1
+  },
+  {
+   "site": "VALE-21",
+   "nom": "Avenue Sadi Carnot",
+   "lat": 44.933278,
+   "lon": 4.89605,
+   "flux": "verre",
+   "nbUnites": 1
+  },
+  {
+   "site": "VALE-22",
+   "nom": "Chemin de Ronde",
+   "lat": 44.932088,
+   "lon": 4.90146,
+   "flux": "ordures_menageres",
+   "nbUnites": 2
+  },
+  {
+   "site": "VALE-23",
+   "nom": "Boulevard Winston Churchill",
+   "lat": 44.934888,
+   "lon": 4.918803,
+   "flux": "verre",
+   "nbUnites": 1
+  },
+  {
+   "site": "VALE-23",
+   "nom": "Boulevard Winston Churchill",
+   "lat": 44.934888,
+   "lon": 4.918803,
+   "flux": "emballages",
+   "nbUnites": 1
+  },
+  {
+   "site": "VALE-23",
+   "nom": "Boulevard Winston Churchill",
+   "lat": 44.934888,
+   "lon": 4.918803,
+   "flux": "papier",
+   "nbUnites": 1
+  },
+  {
+   "site": "VALE-24",
+   "nom": "Rue Jean-François la Pérouse",
+   "lat": 44.929111,
+   "lon": 4.901822,
+   "flux": "verre",
+   "nbUnites": 1
+  },
+  {
+   "site": "VALE-25",
+   "nom": "Rue Julien Veyrenc",
+   "lat": 44.929588,
+   "lon": 4.898004,
+   "flux": "emballages",
+   "nbUnites": 1
+  },
+  {
+   "site": "VALE-26",
+   "nom": "Avenue Georges Clemenceau",
+   "lat": 44.936586,
+   "lon": 4.898819,
+   "flux": "papier",
+   "nbUnites": 1
+  },
+  {
+   "site": "VALE-26",
+   "nom": "Avenue Georges Clemenceau",
+   "lat": 44.936586,
+   "lon": 4.898819,
+   "flux": "verre",
+   "nbUnites": 1
+  },
+  {
+   "site": "VALE-26",
+   "nom": "Avenue Georges Clemenceau",
+   "lat": 44.936586,
+   "lon": 4.898819,
+   "flux": "emballages",
+   "nbUnites": 1
+  },
+  {
+   "site": "VALE-27",
+   "nom": "Place Alphonse de Lamartine 2",
+   "lat": 44.930193,
+   "lon": 4.89982,
+   "flux": "ordures_menageres",
+   "nbUnites": 1
+  },
+  {
+   "site": "VALE-27",
+   "nom": "Place Alphonse de Lamartine 2",
+   "lat": 44.930193,
+   "lon": 4.89982,
+   "flux": "emballages",
+   "nbUnites": 1
+  },
+  {
+   "site": "VALE-27",
+   "nom": "Place Alphonse de Lamartine 2",
+   "lat": 44.930193,
+   "lon": 4.89982,
+   "flux": "verre",
+   "nbUnites": 1
+  },
+  {
+   "site": "VALE-27",
+   "nom": "Place Alphonse de Lamartine 2",
+   "lat": 44.930193,
+   "lon": 4.89982,
+   "flux": "papier",
+   "nbUnites": 1
+  },
+  {
+   "site": "VALE-27",
+   "nom": "Place Alphonse de Lamartine 2",
+   "lat": 44.930193,
+   "lon": 4.89982,
+   "flux": "carton",
+   "nbUnites": 1
+  },
+  {
+   "site": "VALE-27",
+   "nom": "Place Alphonse de Lamartine 2",
+   "lat": 44.930193,
+   "lon": 4.89982,
+   "flux": "textile",
+   "nbUnites": 1
+  },
+  {
+   "site": "VALE-28",
+   "nom": "Rue Lebrun Tossa",
+   "lat": 44.92522,
+   "lon": 4.896231,
+   "flux": "ordures_menageres",
+   "nbUnites": 1
+  },
+  {
+   "site": "VALE-28",
+   "nom": "Rue Lebrun Tossa",
+   "lat": 44.92522,
+   "lon": 4.896231,
+   "flux": "emballages",
+   "nbUnites": 1
+  },
+  {
+   "site": "VALE-28",
+   "nom": "Rue Lebrun Tossa",
+   "lat": 44.92522,
+   "lon": 4.896231,
+   "flux": "verre",
+   "nbUnites": 1
+  },
+  {
+   "site": "VALE-28",
+   "nom": "Rue Lebrun Tossa",
+   "lat": 44.92522,
+   "lon": 4.896231,
+   "flux": "papier",
+   "nbUnites": 1
+  },
+  {
+   "site": "VALE-28",
+   "nom": "Rue Lebrun Tossa",
+   "lat": 44.92522,
+   "lon": 4.896231,
+   "flux": "carton",
+   "nbUnites": 1
+  },
+  {
+   "site": "VALE-28",
+   "nom": "Rue Lebrun Tossa",
+   "lat": 44.92522,
+   "lon": 4.896231,
+   "flux": "textile",
+   "nbUnites": 1
+  },
+  {
+   "site": "VALE-29",
+   "nom": "Chemin de l'Eperviere",
+   "lat": 44.918466,
+   "lon": 4.8752,
+   "flux": "ordures_menageres",
+   "nbUnites": 1
+  },
+  {
+   "site": "VALE-29",
+   "nom": "Chemin de l'Eperviere",
+   "lat": 44.918466,
+   "lon": 4.8752,
+   "flux": "emballages",
+   "nbUnites": 1
+  },
+  {
+   "site": "VALE-29",
+   "nom": "Chemin de l'Eperviere",
+   "lat": 44.918466,
+   "lon": 4.8752,
+   "flux": "papier",
+   "nbUnites": 1
+  },
+  {
+   "site": "VALE-29",
+   "nom": "Chemin de l'Eperviere",
+   "lat": 44.918466,
+   "lon": 4.8752,
+   "flux": "verre",
+   "nbUnites": 1
+  },
+  {
+   "site": "VALE-30",
+   "nom": "Rue de la Drôme des Collines",
+   "lat": 44.923689,
+   "lon": 4.933974,
+   "flux": "ordures_menageres",
+   "nbUnites": 4
+  },
+  {
+   "site": "VALE-31",
+   "nom": "Place Sebastien de Chamfort",
+   "lat": 44.926778,
+   "lon": 4.89532,
+   "flux": "ordures_menageres",
+   "nbUnites": 1
+  },
+  {
+   "site": "VALE-31",
+   "nom": "Place Sebastien de Chamfort",
+   "lat": 44.926778,
+   "lon": 4.89532,
+   "flux": "emballages",
+   "nbUnites": 1
+  },
+  {
+   "site": "VALE-31",
+   "nom": "Place Sebastien de Chamfort",
+   "lat": 44.926778,
+   "lon": 4.89532,
+   "flux": "verre",
+   "nbUnites": 1
+  },
+  {
+   "site": "VALE-31",
+   "nom": "Place Sebastien de Chamfort",
+   "lat": 44.926778,
+   "lon": 4.89532,
+   "flux": "papier",
+   "nbUnites": 1
+  },
+  {
+   "site": "VALE-31",
+   "nom": "Place Sebastien de Chamfort",
+   "lat": 44.926778,
+   "lon": 4.89532,
+   "flux": "carton",
+   "nbUnites": 1
+  },
+  {
+   "site": "VALE-31",
+   "nom": "Place Sebastien de Chamfort",
+   "lat": 44.926778,
+   "lon": 4.89532,
+   "flux": "textile",
+   "nbUnites": 1
+  },
+  {
+   "site": "VALE-32",
+   "nom": "Avenue Victor Hugo 2",
+   "lat": 44.92566,
+   "lon": 4.888677,
+   "flux": "verre",
+   "nbUnites": 1
+  },
+  {
+   "site": "VALE-33",
+   "nom": "Avenue Victor Hugo 3",
+   "lat": 44.921544,
+   "lon": 4.886171,
+   "flux": "verre",
+   "nbUnites": 1
+  },
+  {
+   "site": "VALE-34",
+   "nom": "Rue René de Chateaubriand",
+   "lat": 44.921217,
+   "lon": 4.893131,
+   "flux": "verre",
+   "nbUnites": 1
+  },
+  {
+   "site": "VALE-35",
+   "nom": "Avenue Maurice Faure",
+   "lat": 44.924623,
+   "lon": 4.884884,
+   "flux": "verre",
+   "nbUnites": 1
+  },
+  {
+   "site": "VALE-36",
+   "nom": "Rue de l'Armée Belge",
+   "lat": 44.928644,
+   "lon": 4.903155,
+   "flux": "ordures_menageres",
+   "nbUnites": 1
+  },
+  {
+   "site": "VALE-36",
+   "nom": "Rue de l'Armée Belge",
+   "lat": 44.928644,
+   "lon": 4.903155,
+   "flux": "emballages",
+   "nbUnites": 1
+  },
+  {
+   "site": "VALE-36",
+   "nom": "Rue de l'Armée Belge",
+   "lat": 44.928644,
+   "lon": 4.903155,
+   "flux": "verre",
+   "nbUnites": 1
+  },
+  {
+   "site": "VALE-36",
+   "nom": "Rue de l'Armée Belge",
+   "lat": 44.928644,
+   "lon": 4.903155,
+   "flux": "papier",
+   "nbUnites": 1
+  },
+  {
+   "site": "VALE-36",
+   "nom": "Rue de l'Armée Belge",
+   "lat": 44.928644,
+   "lon": 4.903155,
+   "flux": "carton",
+   "nbUnites": 1
+  },
+  {
+   "site": "VALE-36",
+   "nom": "Rue de l'Armée Belge",
+   "lat": 44.928644,
+   "lon": 4.903155,
+   "flux": "textile",
+   "nbUnites": 1
+  },
+  {
+   "site": "VALE-37",
+   "nom": "Chemin de l'Eperviere 2",
+   "lat": 44.922166,
+   "lon": 4.876417,
+   "flux": "verre",
+   "nbUnites": 1
+  },
+  {
+   "site": "VALE-37",
+   "nom": "Chemin de l'Eperviere 2",
+   "lat": 44.922166,
+   "lon": 4.876417,
+   "flux": "emballages",
+   "nbUnites": 1
+  },
+  {
+   "site": "VALE-37",
+   "nom": "Chemin de l'Eperviere 2",
+   "lat": 44.922166,
+   "lon": 4.876417,
+   "flux": "papier",
+   "nbUnites": 1
+  },
+  {
+   "site": "VALE-38",
+   "nom": "Avenue du Grand Charran",
+   "lat": 44.923736,
+   "lon": 4.910269,
+   "flux": "ordures_menageres",
+   "nbUnites": 1
+  },
+  {
+   "site": "VALE-38",
+   "nom": "Avenue du Grand Charran",
+   "lat": 44.923736,
+   "lon": 4.910269,
+   "flux": "emballages",
+   "nbUnites": 1
+  },
+  {
+   "site": "VALE-38",
+   "nom": "Avenue du Grand Charran",
+   "lat": 44.923736,
+   "lon": 4.910269,
+   "flux": "verre",
+   "nbUnites": 1
+  },
+  {
+   "site": "VALE-38",
+   "nom": "Avenue du Grand Charran",
+   "lat": 44.923736,
+   "lon": 4.910269,
+   "flux": "papier",
+   "nbUnites": 1
+  },
+  {
+   "site": "VALE-38",
+   "nom": "Avenue du Grand Charran",
+   "lat": 44.923736,
+   "lon": 4.910269,
+   "flux": "carton",
+   "nbUnites": 1
+  },
+  {
+   "site": "VALE-38",
+   "nom": "Avenue du Grand Charran",
+   "lat": 44.923736,
+   "lon": 4.910269,
+   "flux": "textile",
+   "nbUnites": 1
+  }
+ ],
+ "observations": []
+}
