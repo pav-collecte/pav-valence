@@ -1,0 +1,37 @@
+{
+  "_": "Généré par n8n depuis l’onglet Parametres du classeur de la commune. Ne pas modifier ici : ce serait écrasé.",
+  "commune": {
+    "nom": "Valence",
+    "departement": "26",
+    "codePostal": "26000",
+    "codeInsee": "26362",
+    "prefixeCode": "VALE",
+    "maire": "Nicolas DARAGON",
+    "telephone": "04 75 79 20 00",
+    "email": "laurent.duc@mairie-albon.fr",
+    "siteMairie": "https://www.valence.fr",
+    "logo": "logo.png",
+    "logoDrive": "https://drive.google.com/file/d/1i9oli8o21vXrJB5xnsExkqrcFRi3d322/view"
+  },
+  "adresses": {
+    "application": "https://pav-collecte.github.io/pav-valence/",
+    "meteo": "https://pav-collecte.github.io/pav-valence/meteo/",
+    "referentiel": "meteo/donnees.json"
+  },
+  "terrain": {
+    "rayonM": 100,
+    "precisionMaxM": 30,
+    "alerteJours": 2
+  },
+  "mentions": {
+    "source": "classeur de la commune, feuilles Référentiel et Observations"
+  },
+  "depot": {
+    "endpoint": "https://n8n.srv1040760.hstgr.cloud/webhook/pav-photo"
+  },
+  "photos": {
+    "hebergeur": "google-drive",
+    "vue": "https://drive.google.com/file/d/{id}/view",
+    "vignette": "https://drive.google.com/thumbnail?id={id}&sz=w{largeur}"
+  }
+}
