@@ -1,10 +1,9 @@
 {
  "commune": "Valence",
  "departement": "26",
- "maj": "2026-11-28T01:31:57Z",
+ "maj": "2026-11-28T01:47:19Z",
  "source": "classeur des relevés de Valence",
- "referentiel": [],
- "aVerifier": [
+ "referentiel": [
   {
    "site": "VALE-01",
    "nom": "Rue Jean Racine",
@@ -678,5 +677,6 @@
    "nbUnites": 1
   }
  ],
+ "aVerifier": [],
  "observations": []
 }
