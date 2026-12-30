@@ -5,6 +5,9 @@
     "meteo": "https://pav-collecte.github.io/pav-valence/meteo/",
     "referentiel": "meteo/donnees.json"
   },
+  "apparence": {
+    "couleurCadre": "#e8b000"
+  },
   "commune": {
     "codeInsee": "26362",
     "codePostal": "26000",
@@ -19,7 +22,7 @@
     "telephone": "04 75 79 20 00"
   },
   "depot": {
-    "endpoint": "https://n8n.srv1040760.hstgr.cloud/webhook/pav-photo"
+    "endpoint": "https://serveur.mairie-albon.fr/webhook/pav-photo"
   },
   "mentions": {
     "source": "classeur de la commune, feuilles Référentiel et Observations"
